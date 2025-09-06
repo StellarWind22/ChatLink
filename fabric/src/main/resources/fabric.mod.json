@@ -15,7 +15,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.stellarwind22.discordlink.fabric.ChatLinkFabric"
+      "com.stellarwind22.chatlink.fabric.ChatLinkFabric"
     ]
   },
   "mixins": [
