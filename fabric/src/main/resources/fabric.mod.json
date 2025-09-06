@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "chatlink",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "${description}",
+  "authors": [
+    "StellarWind22"
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "MIT",
+  "icon": "assets/chatlink/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.stellarwind22.discordlink.fabric.ChatLinkFabric"
+    ]
+  },
+  "mixins": [
+    "chatlink.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "architectury": ">=17.0.8",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

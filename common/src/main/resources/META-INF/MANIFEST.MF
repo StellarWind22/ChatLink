@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Created-By: ${author}
+Main-Class: com.stellarwind22.chatlink.ChatLink
+Implementation-Title: ChatLink
+Implementation-Version: ${version}

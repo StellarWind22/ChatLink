@@ -1,0 +1,6 @@
+name: ChatLink
+version: '${version}'
+main: com.stellarwind22.chatLink.spigot.ChatLink
+api-version: '1.21'
+authors: [${author}]
+description: ${description}
