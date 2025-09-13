@@ -6,6 +6,6 @@ import net.fabricmc.api.ModInitializer;
 public final class ChatLinkFabric implements ModInitializer {
     @Override
     public void onInitialize() {
-        ChatLink.modInit();
+        ChatLink.initMod();
     }
 }

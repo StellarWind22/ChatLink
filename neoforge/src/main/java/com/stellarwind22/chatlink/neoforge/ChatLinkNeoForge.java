@@ -7,6 +7,6 @@ import net.neoforged.fml.common.Mod;
 public final class ChatLinkNeoForge {
     public ChatLinkNeoForge() {
         // Run our common setup.
-        ChatLink.modInit();
+        ChatLink.initMod();
     }
 }

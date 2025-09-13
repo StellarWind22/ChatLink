@@ -9,6 +9,7 @@ repositories {
 dependencies {
     //Non-Minecraft
     implementation "commons-cli:commons-cli:$rootProject.apache_cli_version"
+    implementation "org.apache.commons:commons-collections4:$rootProject.apache_collections_version"
     implementation "com.discord4j:discord4j-core:$rootProject.discord4j_version"
 
     //Minecraft

@@ -1,4 +1,4 @@
-package com.stellarwind22.chatLink.spigot;
+package com.stellarwind22.chatlink.spigot;
 
 import org.bukkit.plugin.java.JavaPlugin;
 
